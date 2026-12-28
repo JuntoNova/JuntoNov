@@ -4,4 +4,9 @@ wrangler.jsonc
 .wrangler
 node_modules
 .git
+.gitignore
 .assetsignore
+package.json
+package-lock.json
+tailwind.config.js
+src

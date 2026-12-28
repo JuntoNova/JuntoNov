@@ -1,0 +1,11 @@
+{
+  "name": "juntonova-site",
+  "private": true,
+  "description": "Static Junto Nova website. Tailwind CSS is compiled ahead of time so Cloudflare Pages can serve the committed stylesheet with no extra build step.",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.css -o styles/tailwind.min.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
