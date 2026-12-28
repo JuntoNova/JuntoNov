@@ -2,7 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap">
 <link rel="canonical" href="https://juntonova.com/issues">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Junto Nova">
+<meta property="og:title" content="Issues · Junto Nova">
+<meta property="og:description" content="Changes that lower what families pay or raise what they earn and own, placed by how much money they move and how easy they are to make.">
+<meta property="og:url" content="https://juntonova.com/issues">
+<meta property="og:image" content="https://juntonova.com/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Junto Nova. A stake in the dream.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Issues · Junto Nova">
+<meta name="twitter:description" content="Changes that lower what families pay or raise what they earn and own, placed by how much money they move and how easy they are to make.">
+<meta name="twitter:image" content="https://juntonova.com/og-default.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Issues · Junto Nova</title>
 <meta name="description" content="Changes that lower what families pay or raise what they earn and own, placed by how much money they move and how easy they are to make.">
@@ -13,7 +29,6 @@
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <link rel="stylesheet" href="jn-polish.css?v=20261117b">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap');
 :root{--charcoal:#1A1A1A;--ember:#C45C26;--muted:#64748B;--border:#E2E8F0;--surface:#F8FAFC;--paper:#F0E6D3}
 body{font-family:Inter,system-ui,sans-serif;color:var(--charcoal);background:#fff}
 .display{font-family:'Playfair Display',Georgia,serif;font-weight:700;letter-spacing:-0.02em}
@@ -135,6 +150,7 @@ details summary{cursor:pointer}
 .btn-dark{display:inline-flex;margin-top:.7rem;border-radius:.75rem;background:var(--charcoal);color:#fff;font-weight:600;font-size:.875rem;padding:.6rem 1.1rem}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://juntonova.com/#organization","name":"Junto Nova","legalName":"Junto Nova LLC","url":"https://juntonova.com/","logo":"https://juntonova.com/icon-512.png","description":"Junto Nova makes buying and owning a genuine stake in the dream possible for every American family by driving down the costs of housing, transportation, education, energy, healthcare, and taxes.","foundingDate":"2026","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX"},"sameAs":["https://www.linkedin.com/company/juntonova/","https://x.com/JuntoNov"]},{"@type":"WebSite","@id":"https://juntonova.com/#website","name":"Junto Nova","url":"https://juntonova.com/","publisher":{"@id":"https://juntonova.com/#organization"}},{"@type":"WebPage","@id":"https://juntonova.com/issues#webpage","url":"https://juntonova.com/issues","name":"Issues · Junto Nova","description":"Changes that lower what families pay or raise what they earn and own, placed by how much money they move and how easy they are to make.","isPartOf":{"@id":"https://juntonova.com/#website"},"about":{"@id":"https://juntonova.com/#organization"},"publisher":{"@id":"https://juntonova.com/#organization"},"breadcrumb":{"@id":"https://juntonova.com/issues#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://juntonova.com/issues#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://juntonova.com/"},{"@type":"ListItem","position":2,"name":"Issues","item":"https://juntonova.com/issues"}]}]}</script>
 </head>
 <body>
 <a class="jn-skip" href="#main">Skip to main content</a>
@@ -238,8 +254,9 @@ document.addEventListener('click',function(e){if(open()&&!m.contains(e.target)&&
 <span>© 2026</span>
 </div></div></footer>
 
-<script src="data/grid-data.js?v=20261117a"></script>
+<script src="data/grid-data.js?v=20261117a" defer></script>
 <script>
+document.addEventListener("DOMContentLoaded",function(){
 const G = window.GRID;
 const TH=(window.THREATS&&window.THREATS.dots)||[];
 if(TH.length){G.dots=G.dots.concat(TH);TH.forEach(t=>(t.links||[]).forEach(k=>{const a=G.dots.find(x=>x.id===k.id&&!x.threat);if(a){a.watch=a.watch||[];if(!a.watch.includes(t.id))a.watch.push(t.id);}}));}
@@ -406,6 +423,7 @@ function sync(){
 }
 let rt=0;window.addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(paintMatrix,150);});
 sync();
+});
 </script>
 </body>
 </html>
